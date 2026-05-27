@@ -1,0 +1,17 @@
+SELECT TOP (1000) [prd_ProdID]
+      ,[prd_ProdTS]
+      ,[prd_ClassNum]
+      ,[prd_PalletNo]
+      ,[prd_CycleTime]
+      ,[prd_StackPos]
+      ,[prd_StackQty]
+      ,[prd_PLCCount]
+      ,[prd_ADIClassNum]
+      ,[prd_ADIPalletType]
+      ,[prd_ADIDamagedElements]
+      ,[prd_OperatorNum]
+      ,[prd_DamagedElements]
+      ,[prd_SortMode]
+FROM [Production].[dbo].[PRD_ProductionHistory]
+WHERE prd_prodts >= '04-26-2026 00:00:00'
+ORDER BY prd_prodts DESC
